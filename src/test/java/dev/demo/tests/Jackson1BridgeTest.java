@@ -1,8 +1,8 @@
 package dev.demo.tests;
 
 import dev.demo.jackson1.Jackson1Bridge;
-import org.junit.Test;
-import static org.junit.Assert.*;
+import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.*;
 
 public class Jackson1BridgeTest {
     @Test
